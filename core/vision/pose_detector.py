@@ -1,4 +1,5 @@
-﻿import cv2
+﻿
+import cv2
 import mediapipe as mp
 
 
@@ -9,7 +10,7 @@ class PoseDetector:
 
         self.pose = self.mp_pose.Pose(
             static_image_mode=False,
-            model_complexity=1,
+            model_complexity=0,
             smooth_landmarks=True,
             enable_segmentation=False,
             min_detection_confidence=detection_confidence,

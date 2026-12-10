@@ -1,6 +1,7 @@
-﻿streamlit==1.54.0
+﻿
+streamlit==1.54.0
 numpy==1.26.4
-opencv-python==4.10.0.84
+opencv-contrib-python==4.11.0.86
 mediapipe==0.10.21
 pandas==2.2.3
 groq>=0.12.0
@@ -9,3 +10,5 @@ gTTS==2.5.3
 supabase>=2.10.0
 pytest>=8.3.0
 pyarrow==19.0.1
+streamlit-webrtc==0.79.1
+av==18.1.1
